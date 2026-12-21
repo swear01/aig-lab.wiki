@@ -1,22 +1,17 @@
-# AIG Lab Wiki
+# AIG Lab
 
-研究問題：在相同模型、時間與算力下，改進後的工具環境（E1）能否讓 LLM 從高階函數合成出更小、符合深度限制的等價 AIG。完整設計以 repo 內文件為準：
+**2026-12-22 · E3 已停止派題，Astra Medium 等待開跑指示。** 未完成的舊批次保留，不補跑，也不因額度恢復自動續派。
 
-- [研究提案](https://github.com/swear01/aig-lab/blob/main/docs/proposal.md)
-- [執行規格與驗收](https://github.com/swear01/aig-lab/blob/main/docs/protocol.md)
-- [實驗環境與隔離](https://github.com/swear01/aig-lab/blob/main/docs/environment.md)
-- [Agent 規則](https://github.com/swear01/aig-lab/blob/main/AGENTS.md)
+## 研究問題
 
-Wiki 只放總覽、決策與批次紀錄，細節與規格以 repo 為準。
+在固定模型與每題求解預算下，LLM 能否透過自主研究改進自己的求解環境，在未見函數上合成更小且符合深度限制的等價 AIG？
 
-## 頁面
+- [[E3 結案]] 整理 28 批固定 GPU、7 個完整共用輪次、Astra 時間收益及其他獨立組。
+- [[Astra 連續新題]] 說明內外圈、版本凍結、題目去重及啟動條件。
+- [[實驗環境]] 區分固定的研究框架與可演化的求解環境。
+- [[批次紀錄]] 保留 E 系列的歷史決策與結果。
+- [[開發流程]] 說明如何從文件、稽核與程式審查交付研究。
 
-- [[實驗環境]]：資源設定、核心槽位、GPU 共用、映像
-- [[批次紀錄]]：每一輪的設定、結果與是否有效
-- [[開發流程]]：誰實作、誰審查、PR 與文件規則
+## 正式規格
 
-## 目前狀態（2026-12-18）
-
-- 第一輪 E0 開發批次因資源配置錯誤作廢，見 [[批次紀錄]]。
-- 正在把批次程式搬進 repo（`harness/`），並改用 Dockerfile 建立可重建的工具映像。
-- 第二輪開發批次在每個模型試跑通過、且經確認後才會開跑。
+依序查閱 [Proposal](https://github.com/swear01/aig-lab/blob/main/docs/proposal.md)、[Protocol](https://github.com/swear01/aig-lab/blob/main/docs/protocol.md)、[Environment](https://github.com/swear01/aig-lab/blob/main/docs/environment.md)。實際操作見[執行手冊](https://github.com/swear01/aig-lab/blob/main/docs/astra-run.md)。Wiki 只發布摘要，保留題、候選及研究逐字紀錄不公開。
