@@ -1,5 +1,7 @@
 # Astra 連續新題
 
+**2026-12-23：本頁是前一階段的設計。** 正式評測暫停，資料保留。新方向見 [[經驗與關鍵資訊]] 和 [#88](https://github.com/swear01/aig-lab/issues/88)。
+
 **單一受信任的主機帳號操作。** 本次授權只涵蓋一個自動題流。控制器負責抽題、去重、評分與封存，不再另設保管人，也不要求使用者挑題。
 
 ## 問題生成器與驗證器
@@ -27,4 +29,4 @@ Python 規格在隔離容器內產生完整真值表，Yosys 從另一份 Verilo
 
 先看達標率，再看雙方都達標的題目上 AND 數的差異。每輪題目不同，不能用平均電路大小的時間走勢直接判斷進步。外圈預算、實際投入和已見資料量分開記錄。自發建立工具、提出假設與查證反例屬事後觀察，不寫入模型指令。
 
-詳見 [#69](https://github.com/swear01/aig-lab/issues/69)、[#70](https://github.com/swear01/aig-lab/issues/70) 和[啟動前條件](https://github.com/swear01/aig-lab/blob/main/docs/astra-run.md)。
+當時的討論見 [#69](https://github.com/swear01/aig-lab/issues/69)、[#70](https://github.com/swear01/aig-lab/issues/70) 和[啟動前條件](https://github.com/swear01/aig-lab/blob/main/docs/astra-run.md)。
